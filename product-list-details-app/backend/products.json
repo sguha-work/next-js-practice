@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "productName": "Product 1",
+    "title": "High-quality Home Appliances product #1",
+    "type": "Home Appliances",
+    "price": 12.37,
+    "image": "https://picsum.photos/seed/1/300/200",
+    "description": "This is a premium Home Appliances item with exceptional build quality and design, model #1."
+  },
+  {
+    "id": 2,
+    "productName": "Product 2",
+    "title": "High-quality Home Decor product #2",
+    "type": "Home Decor",
+    "price": 14.74,
+    "image": "https://picsum.photos/seed/2/300/200",
+    "description": "This is a premium Home Decor item with exceptional build quality and design, model #2."
+  },
+  {
+    "id": 3,
+    "productName": "Product 3",
+    "title": "High-quality Clothing product #3",
+    "type": "Clothing",
+    "price": 17.11,
+    "image": "https://picsum.photos/seed/3/300/200",
+    "description": "This is a premium Clothing item with exceptional build quality and design, model #3."
+  },
+  {
+    "id": 4,
+    "productName": "Product 4",
+    "title": "High-quality Outdoors product #4",
+    "type": "Outdoors",
+    "price": 19.48,
+    "image": "https://picsum.photos/seed/4/300/200",
+    "description": "This is a premium Outdoors item with exceptional build quality and design, model #4."
+  },
+  {
+    "id": 5,
+    "productName": "Product 5",
+    "title": "High-quality Footwear product #5",
+    "type": "Footwear",
+    "price": 21.85,
+    "image": "https://picsum.photos/seed/5/300/200",
+    "description": "This is a premium Footwear item with exceptional build quality and design, model #5."
+  },
+  {
+    "id": 6,
+    "productName": "Product 6",
+    "title": "High-quality Personal Care product #6",
+    "type": "Personal Care",
+    "price": 24.22,
+    "image": "https://picsum.photos/seed/6/300/200",
+    "description": "This is a premium Personal Care item with exceptional build quality and design, model #6."
+  },
+  {
+    "id": 7,
+    "productName": "Product 7",
+    "title": "High-quality Health product #7",
+    "type": "Health",
+    "price": 26.59,
+    "image": "https://picsum.photos/seed/7/300/200",
+    "description": "This is a premium Health item with exceptional build quality and design, model #7."
+  },
+  {
+    "id": 8,
+    "productName": "Product 8",
+    "title": "High-quality Fitness product #8",
+    "type": "Fitness",
+    "price": 28.96,
+    "image": "https://picsum.photos/seed/8/300/200",
+    "description": "This is a premium Fitness item with exceptional build quality and design, model #8."
+  },
+  {
+    "id": 9,
+    "productName": "Product 9",
+    "title": "High-quality Office product #9",
+    "type": "Office",
+    "price": 31.33,
+    "image": "https://picsum.photos/seed/9/300/200",
+    "description": "This is a premium Office item with exceptional build quality and design, model #9."
+  },
+  {
+    "id": 10,
+    "productName": "Product 10",
+    "title": "High-quality Accessories product #10",
+    "type": "Accessories",
+    "price": 33.7,
+    "image": "https://picsum.photos/seed/10/300/200",
+    "description": "This is a premium Accessories item with exceptional build quality and design, model #10."
+  },
+  {
+    "id": 11,
+    "productName": "Product 11",
+    "title": "High-quality Fashion product #11",
+    "type": "Fashion",
+    "price": 36.07,
+    "image": "https://picsum.photos/seed/11/300/200",
+    "description": "This is a premium Fashion item with exceptional build quality and design, model #11."
+  },
+  {
+    "id": 12,
+    "productName": "Product 12",
+    "title": "High-quality Home & Living product #12",
+    "type": "Home & Living",
+    "price": 38.44,
+    "image": "https://picsum.photos/seed/12/300/200",
+    "description": "This is a premium Home & Living item with exceptional build quality and design, model #12."
+  },
+  {
+    "id": 13,
+    "productName": "Product 13",
+    "title": "High-quality Wearables product #13",
+    "type": "Wearables",
+    "price": 40.81,
+    "image": "https://picsum.photos/seed/13/300/200",
+    "description": "This is a premium Wearables item with exceptional build quality and design, model #13."
+  },
+  {
+    "id": 14,
+    "productName": "Product 14",
+    "title": "High-quality Electronics product #14",
+    "type": "Electronics",
+    "price": 43.18,
+    "image": "https://picsum.photos/seed/14/300/200",
+    "description": "This is a premium Electronics item with exceptional build quality and design, model #14."
+  },
+  {
+    "id": 15,
+    "productName": "Product 15",
+    "title": "High-quality Home Appliances product #15",
+    "type": "Home Appliances",
+    "price": 45.55,
+    "image": "https://picsum.photos/seed/15/300/200",
+    "description": "This is a premium Home Appliances item with exceptional build quality and design, model #15."
+  },
+  {
+    "id": 16,
+    "productName": "Product 16",
+    "title": "High-quality Home Decor product #16",
+    "type": "Home Decor",
+    "price": 47.92,
+    "image": "https://picsum.photos/seed/16/300/200",
+    "description": "This is a premium Home Decor item with exceptional build quality and design, model #16."
+  },
+  {
+    "id": 17,
+    "productName": "Product 17",
+    "title": "High-quality Clothing product #17",
+    "type": "Clothing",
+    "price": 50.29,
+    "image": "https://picsum.photos/seed/17/300/200",
+    "description": "This is a premium Clothing item with exceptional build quality and design, model #17."
+  },
+  {
+    "id": 18,
+    "productName": "Product 18",
+    "title": "High-quality Outdoors product #18",
+    "type": "Outdoors",
+    "price": 52.66,
+    "image": "https://picsum.photos/seed/18/300/200",
+    "description": "This is a premium Outdoors item with exceptional build quality and design, model #18."
+  },
+  {
+    "id": 19,
+    "productName": "Product 19",
+    "title": "High-quality Footwear product #19",
+    "type": "Footwear",
+    "price": 55.03,
+    "image": "https://picsum.photos/seed/19/300/200",
+    "description": "This is a premium Footwear item with exceptional build quality and design, model #19."
+  },
+  {
+    "id": 20,
+    "productName": "Product 20",
+    "title": "High-quality Personal Care product #20",
+    "type": "Personal Care",
+    "price": 57.4,
+    "image": "https://picsum.photos/seed/20/300/200",
+    "description": "This is a premium Personal Care item with exceptional build quality and design, model #20."
+  },
+  {
+    "id": 21,
+    "productName": "Product 21",
+    "title": "High-quality Health product #21",
+    "type": "Health",
+    "price": 59.77,
+    "image": "https://picsum.photos/seed/21/300/200",
+    "description": "This is a premium Health item with exceptional build quality and design, model #21."
+  },
+  {
+    "id": 22,
+    "productName": "Product 22",
+    "title": "High-quality Fitness product #22",
+    "type": "Fitness",
+    "price": 62.14,
+    "image": "https://picsum.photos/seed/22/300/200",
+    "description": "This is a premium Fitness item with exceptional build quality and design, model #22."
+  },
+  {
+    "id": 23,
+    "productName": "Product 23",
+    "title": "High-quality Office product #23",
+    "type": "Office",
+    "price": 64.51,
+    "image": "https://picsum.photos/seed/23/300/200",
+    "description": "This is a premium Office item with exceptional build quality and design, model #23."
+  },
+  {
+    "id": 24,
+    "productName": "Product 24",
+    "title": "High-quality Accessories product #24",
+    "type": "Accessories",
+    "price": 66.88,
+    "image": "https://picsum.photos/seed/24/300/200",
+    "description": "This is a premium Accessories item with exceptional build quality and design, model #24."
+  },
+  {
+    "id": 25,
+    "productName": "Product 25",
+    "title": "High-quality Fashion product #25",
+    "type": "Fashion",
+    "price": 69.25,
+    "image": "https://picsum.photos/seed/25/300/200",
+    "description": "This is a premium Fashion item with exceptional build quality and design, model #25."
+  },
+  {
+    "id": 26,
+    "productName": "Product 26",
+    "title": "High-quality Home & Living product #26",
+    "type": "Home & Living",
+    "price": 71.62,
+    "image": "https://picsum.photos/seed/26/300/200",
+    "description": "This is a premium Home & Living item with exceptional build quality and design, model #26."
+  },
+  {
+    "id": 27,
+    "productName": "Product 27",
+    "title": "High-quality Wearables product #27",
+    "type": "Wearables",
+    "price": 73.99,
+    "image": "https://picsum.photos/seed/27/300/200",
+    "description": "This is a premium Wearables item with exceptional build quality and design, model #27."
+  },
+  {
+    "id": 28,
+    "productName": "Product 28",
+    "title": "High-quality Electronics product #28",
+    "type": "Electronics",
+    "price": 76.36,
+    "image": "https://picsum.photos/seed/28/300/200",
+    "description": "This is a premium Electronics item with exceptional build quality and design, model #28."
+  },
+  {
+    "id": 29,
+    "productName": "Product 29",
+    "title": "High-quality Home Appliances product #29",
+    "type": "Home Appliances",
+    "price": 78.73,
+    "image": "https://picsum.photos/seed/29/300/200",
+    "description": "This is a premium Home Appliances item with exceptional build quality and design, model #29."
+  },
+  {
+    "id": 30,
+    "productName": "Product 30",
+    "title": "High-quality Home Decor product #30",
+    "type": "Home Decor",
+    "price": 81.1,
+    "image": "https://picsum.photos/seed/30/300/200",
+    "description": "This is a premium Home Decor item with exceptional build quality and design, model #30."
+  },
+  {
+    "id": 31,
+    "productName": "Product 31",
+    "title": "High-quality Clothing product #31",
+    "type": "Clothing",
+    "price": 83.47,
+    "image": "https://picsum.photos/seed/31/300/200",
+    "description": "This is a premium Clothing item with exceptional build quality and design, model #31."
+  },
+  {
+    "id": 32,
+    "productName": "Product 32",
+    "title": "High-quality Outdoors product #32",
+    "type": "Outdoors",
+    "price": 85.84,
+    "image": "https://picsum.photos/seed/32/300/200",
+    "description": "This is a premium Outdoors item with exceptional build quality and design, model #32."
+  },
+  {
+    "id": 33,
+    "productName": "Product 33",
+    "title": "High-quality Footwear product #33",
+    "type": "Footwear",
+    "price": 88.21,
+    "image": "https://picsum.photos/seed/33/300/200",
+    "description": "This is a premium Footwear item with exceptional build quality and design, model #33."
+  },
+  {
+    "id": 34,
+    "productName": "Product 34",
+    "title": "High-quality Personal Care product #34",
+    "type": "Personal Care",
+    "price": 90.58,
+    "image": "https://picsum.photos/seed/34/300/200",
+    "description": "This is a premium Personal Care item with exceptional build quality and design, model #34."
+  },
+  {
+    "id": 35,
+    "productName": "Product 35",
+    "title": "High-quality Health product #35",
+    "type": "Health",
+    "price": 92.95,
+    "image": "https://picsum.photos/seed/35/300/200",
+    "description": "This is a premium Health item with exceptional build quality and design, model #35."
+  },
+  {
+    "id": 36,
+    "productName": "Product 36",
+    "title": "High-quality Fitness product #36",
+    "type": "Fitness",
+    "price": 95.32,
+    "image": "https://picsum.photos/seed/36/300/200",
+    "description": "This is a premium Fitness item with exceptional build quality and design, model #36."
+  },
+  {
+    "id": 37,
+    "productName": "Product 37",
+    "title": "High-quality Office product #37",
+    "type": "Office",
+    "price": 97.69,
+    "image": "https://picsum.photos/seed/37/300/200",
+    "description": "This is a premium Office item with exceptional build quality and design, model #37."
+  },
+  {
+    "id": 38,
+    "productName": "Product 38",
+    "title": "High-quality Accessories product #38",
+    "type": "Accessories",
+    "price": 100.06,
+    "image": "https://picsum.photos/seed/38/300/200",
+    "description": "This is a premium Accessories item with exceptional build quality and design, model #38."
+  },
+  {
+    "id": 39,
+    "productName": "Product 39",
+    "title": "High-quality Fashion product #39",
+    "type": "Fashion",
+    "price": 102.43,
+    "image": "https://picsum.photos/seed/39/300/200",
+    "description": "This is a premium Fashion item with exceptional build quality and design, model #39."
+  },
+  {
+    "id": 40,
+    "productName": "Product 40",
+    "title": "High-quality Home & Living product #40",
+    "type": "Home & Living",
+    "price": 104.8,
+    "image": "https://picsum.photos/seed/40/300/200",
+    "description": "This is a premium Home & Living item with exceptional build quality and design, model #40."
+  },
+  {
+    "id": 41,
+    "productName": "Product 41",
+    "title": "High-quality Wearables product #41",
+    "type": "Wearables",
+    "price": 107.17,
+    "image": "https://picsum.photos/seed/41/300/200",
+    "description": "This is a premium Wearables item with exceptional build quality and design, model #41."
+  },
+  {
+    "id": 42,
+    "productName": "Product 42",
+    "title": "High-quality Electronics product #42",
+    "type": "Electronics",
+    "price": 109.54,
+    "image": "https://picsum.photos/seed/42/300/200",
+    "description": "This is a premium Electronics item with exceptional build quality and design, model #42."
+  },
+  {
+    "id": 43,
+    "productName": "Product 43",
+    "title": "High-quality Home Appliances product #43",
+    "type": "Home Appliances",
+    "price": 111.91,
+    "image": "https://picsum.photos/seed/43/300/200",
+    "description": "This is a premium Home Appliances item with exceptional build quality and design, model #43."
+  },
+  {
+    "id": 44,
+    "productName": "Product 44",
+    "title": "High-quality Home Decor product #44",
+    "type": "Home Decor",
+    "price": 114.28,
+    "image": "https://picsum.photos/seed/44/300/200",
+    "description": "This is a premium Home Decor item with exceptional build quality and design, model #44."
+  },
+  {
+    "id": 45,
+    "productName": "Product 45",
+    "title": "High-quality Clothing product #45",
+    "type": "Clothing",
+    "price": 116.65,
+    "image": "https://picsum.photos/seed/45/300/200",
+    "description": "This is a premium Clothing item with exceptional build quality and design, model #45."
+  },
+  {
+    "id": 46,
+    "productName": "Product 46",
+    "title": "High-quality Outdoors product #46",
+    "type": "Outdoors",
+    "price": 119.02,
+    "image": "https://picsum.photos/seed/46/300/200",
+    "description": "This is a premium Outdoors item with exceptional build quality and design, model #46."
+  },
+  {
+    "id": 47,
+    "productName": "Product 47",
+    "title": "High-quality Footwear product #47",
+    "type": "Footwear",
+    "price": 121.39,
+    "image": "https://picsum.photos/seed/47/300/200",
+    "description": "This is a premium Footwear item with exceptional build quality and design, model #47."
+  },
+  {
+    "id": 48,
+    "productName": "Product 48",
+    "title": "High-quality Personal Care product #48",
+    "type": "Personal Care",
+    "price": 123.76,
+    "image": "https://picsum.photos/seed/48/300/200",
+    "description": "This is a premium Personal Care item with exceptional build quality and design, model #48."
+  },
+  {
+    "id": 49,
+    "productName": "Product 49",
+    "title": "High-quality Health product #49",
+    "type": "Health",
+    "price": 126.13,
+    "image": "https://picsum.photos/seed/49/300/200",
+    "description": "This is a premium Health item with exceptional build quality and design, model #49."
+  },
+  {
+    "id": 50,
+    "productName": "Product 50",
+    "title": "High-quality Fitness product #50",
+    "type": "Fitness",
+    "price": 128.5,
+    "image": "https://picsum.photos/seed/50/300/200",
+    "description": "This is a premium Fitness item with exceptional build quality and design, model #50."
+  },
+  {
+    "id": 51,
+    "productName": "Product 51",
+    "title": "High-quality Office product #51",
+    "type": "Office",
+    "price": 130.87,
+    "image": "https://picsum.photos/seed/51/300/200",
+    "description": "This is a premium Office item with exceptional build quality and design, model #51."
+  },
+  {
+    "id": 52,
+    "productName": "Product 52",
+    "title": "High-quality Accessories product #52",
+    "type": "Accessories",
+    "price": 133.24,
+    "image": "https://picsum.photos/seed/52/300/200",
+    "description": "This is a premium Accessories item with exceptional build quality and design, model #52."
+  },
+  {
+    "id": 53,
+    "productName": "Product 53",
+    "title": "High-quality Fashion product #53",
+    "type": "Fashion",
+    "price": 135.61,
+    "image": "https://picsum.photos/seed/53/300/200",
+    "description": "This is a premium Fashion item with exceptional build quality and design, model #53."
+  },
+  {
+    "id": 54,
+    "productName": "Product 54",
+    "title": "High-quality Home & Living product #54",
+    "type": "Home & Living",
+    "price": 137.98,
+    "image": "https://picsum.photos/seed/54/300/200",
+    "description": "This is a premium Home & Living item with exceptional build quality and design, model #54."
+  },
+  {
+    "id": 55,
+    "productName": "Product 55",
+    "title": "High-quality Wearables product #55",
+    "type": "Wearables",
+    "price": 140.35,
+    "image": "https://picsum.photos/seed/55/300/200",
+    "description": "This is a premium Wearables item with exceptional build quality and design, model #55."
+  },
+  {
+    "id": 56,
+    "productName": "Product 56",
+    "title": "High-quality Electronics product #56",
+    "type": "Electronics",
+    "price": 142.72,
+    "image": "https://picsum.photos/seed/56/300/200",
+    "description": "This is a premium Electronics item with exceptional build quality and design, model #56."
+  },
+  {
+    "id": 57,
+    "productName": "Product 57",
+    "title": "High-quality Home Appliances product #57",
+    "type": "Home Appliances",
+    "price": 145.09,
+    "image": "https://picsum.photos/seed/57/300/200",
+    "description": "This is a premium Home Appliances item with exceptional build quality and design, model #57."
+  },
+  {
+    "id": 58,
+    "productName": "Product 58",
+    "title": "High-quality Home Decor product #58",
+    "type": "Home Decor",
+    "price": 147.46,
+    "image": "https://picsum.photos/seed/58/300/200",
+    "description": "This is a premium Home Decor item with exceptional build quality and design, model #58."
+  },
+  {
+    "id": 59,
+    "productName": "Product 59",
+    "title": "High-quality Clothing product #59",
+    "type": "Clothing",
+    "price": 149.83,
+    "image": "https://picsum.photos/seed/59/300/200",
+    "description": "This is a premium Clothing item with exceptional build quality and design, model #59."
+  },
+  {
+    "id": 60,
+    "productName": "Product 60",
+    "title": "High-quality Outdoors product #60",
+    "type": "Outdoors",
+    "price": 152.2,
+    "image": "https://picsum.photos/seed/60/300/200",
+    "description": "This is a premium Outdoors item with exceptional build quality and design, model #60."
+  },
+  {
+    "id": 61,
+    "productName": "Product 61",
+    "title": "High-quality Footwear product #61",
+    "type": "Footwear",
+    "price": 154.57,
+    "image": "https://picsum.photos/seed/61/300/200",
+    "description": "This is a premium Footwear item with exceptional build quality and design, model #61."
+  },
+  {
+    "id": 62,
+    "productName": "Product 62",
+    "title": "High-quality Personal Care product #62",
+    "type": "Personal Care",
+    "price": 156.94,
+    "image": "https://picsum.photos/seed/62/300/200",
+    "description": "This is a premium Personal Care item with exceptional build quality and design, model #62."
+  },
+  {
+    "id": 63,
+    "productName": "Product 63",
+    "title": "High-quality Health product #63",
+    "type": "Health",
+    "price": 159.31,
+    "image": "https://picsum.photos/seed/63/300/200",
+    "description": "This is a premium Health item with exceptional build quality and design, model #63."
+  },
+  {
+    "id": 64,
+    "productName": "Product 64",
+    "title": "High-quality Fitness product #64",
+    "type": "Fitness",
+    "price": 161.68,
+    "image": "https://picsum.photos/seed/64/300/200",
+    "description": "This is a premium Fitness item with exceptional build quality and design, model #64."
+  },
+  {
+    "id": 65,
+    "productName": "Product 65",
+    "title": "High-quality Office product #65",
+    "type": "Office",
+    "price": 164.05,
+    "image": "https://picsum.photos/seed/65/300/200",
+    "description": "This is a premium Office item with exceptional build quality and design, model #65."
+  },
+  {
+    "id": 66,
+    "productName": "Product 66",
+    "title": "High-quality Accessories product #66",
+    "type": "Accessories",
+    "price": 166.42,
+    "image": "https://picsum.photos/seed/66/300/200",
+    "description": "This is a premium Accessories item with exceptional build quality and design, model #66."
+  },
+  {
+    "id": 67,
+    "productName": "Product 67",
+    "title": "High-quality Fashion product #67",
+    "type": "Fashion",
+    "price": 168.79,
+    "image": "https://picsum.photos/seed/67/300/200",
+    "description": "This is a premium Fashion item with exceptional build quality and design, model #67."
+  },
+  {
+    "id": 68,
+    "productName": "Product 68",
+    "title": "High-quality Home & Living product #68",
+    "type": "Home & Living",
+    "price": 171.16,
+    "image": "https://picsum.photos/seed/68/300/200",
+    "description": "This is a premium Home & Living item with exceptional build quality and design, model #68."
+  },
+  {
+    "id": 69,
+    "productName": "Product 69",
+    "title": "High-quality Wearables product #69",
+    "type": "Wearables",
+    "price": 173.53,
+    "image": "https://picsum.photos/seed/69/300/200",
+    "description": "This is a premium Wearables item with exceptional build quality and design, model #69."
+  },
+  {
+    "id": 70,
+    "productName": "Product 70",
+    "title": "High-quality Electronics product #70",
+    "type": "Electronics",
+    "price": 175.9,
+    "image": "https://picsum.photos/seed/70/300/200",
+    "description": "This is a premium Electronics item with exceptional build quality and design, model #70."
+  },
+  {
+    "id": 71,
+    "productName": "Product 71",
+    "title": "High-quality Home Appliances product #71",
+    "type": "Home Appliances",
+    "price": 178.27,
+    "image": "https://picsum.photos/seed/71/300/200",
+    "description": "This is a premium Home Appliances item with exceptional build quality and design, model #71."
+  },
+  {
+    "id": 72,
+    "productName": "Product 72",
+    "title": "High-quality Home Decor product #72",
+    "type": "Home Decor",
+    "price": 180.64,
+    "image": "https://picsum.photos/seed/72/300/200",
+    "description": "This is a premium Home Decor item with exceptional build quality and design, model #72."
+  },
+  {
+    "id": 73,
+    "productName": "Product 73",
+    "title": "High-quality Clothing product #73",
+    "type": "Clothing",
+    "price": 183.01,
+    "image": "https://picsum.photos/seed/73/300/200",
+    "description": "This is a premium Clothing item with exceptional build quality and design, model #73."
+  },
+  {
+    "id": 74,
+    "productName": "Product 74",
+    "title": "High-quality Outdoors product #74",
+    "type": "Outdoors",
+    "price": 185.38,
+    "image": "https://picsum.photos/seed/74/300/200",
+    "description": "This is a premium Outdoors item with exceptional build quality and design, model #74."
+  },
+  {
+    "id": 75,
+    "productName": "Product 75",
+    "title": "High-quality Footwear product #75",
+    "type": "Footwear",
+    "price": 187.75,
+    "image": "https://picsum.photos/seed/75/300/200",
+    "description": "This is a premium Footwear item with exceptional build quality and design, model #75."
+  },
+  {
+    "id": 76,
+    "productName": "Product 76",
+    "title": "High-quality Personal Care product #76",
+    "type": "Personal Care",
+    "price": 190.12,
+    "image": "https://picsum.photos/seed/76/300/200",
+    "description": "This is a premium Personal Care item with exceptional build quality and design, model #76."
+  },
+  {
+    "id": 77,
+    "productName": "Product 77",
+    "title": "High-quality Health product #77",
+    "type": "Health",
+    "price": 192.49,
+    "image": "https://picsum.photos/seed/77/300/200",
+    "description": "This is a premium Health item with exceptional build quality and design, model #77."
+  },
+  {
+    "id": 78,
+    "productName": "Product 78",
+    "title": "High-quality Fitness product #78",
+    "type": "Fitness",
+    "price": 194.86,
+    "image": "https://picsum.photos/seed/78/300/200",
+    "description": "This is a premium Fitness item with exceptional build quality and design, model #78."
+  },
+  {
+    "id": 79,
+    "productName": "Product 79",
+    "title": "High-quality Office product #79",
+    "type": "Office",
+    "price": 197.23,
+    "image": "https://picsum.photos/seed/79/300/200",
+    "description": "This is a premium Office item with exceptional build quality and design, model #79."
+  },
+  {
+    "id": 80,
+    "productName": "Product 80",
+    "title": "High-quality Accessories product #80",
+    "type": "Accessories",
+    "price": 199.6,
+    "image": "https://picsum.photos/seed/80/300/200",
+    "description": "This is a premium Accessories item with exceptional build quality and design, model #80."
+  },
+  {
+    "id": 81,
+    "productName": "Product 81",
+    "title": "High-quality Fashion product #81",
+    "type": "Fashion",
+    "price": 201.97,
+    "image": "https://picsum.photos/seed/81/300/200",
+    "description": "This is a premium Fashion item with exceptional build quality and design, model #81."
+  },
+  {
+    "id": 82,
+    "productName": "Product 82",
+    "title": "High-quality Home & Living product #82",
+    "type": "Home & Living",
+    "price": 204.34,
+    "image": "https://picsum.photos/seed/82/300/200",
+    "description": "This is a premium Home & Living item with exceptional build quality and design, model #82."
+  },
+  {
+    "id": 83,
+    "productName": "Product 83",
+    "title": "High-quality Wearables product #83",
+    "type": "Wearables",
+    "price": 206.71,
+    "image": "https://picsum.photos/seed/83/300/200",
+    "description": "This is a premium Wearables item with exceptional build quality and design, model #83."
+  },
+  {
+    "id": 84,
+    "productName": "Product 84",
+    "title": "High-quality Electronics product #84",
+    "type": "Electronics",
+    "price": 209.08,
+    "image": "https://picsum.photos/seed/84/300/200",
+    "description": "This is a premium Electronics item with exceptional build quality and design, model #84."
+  },
+  {
+    "id": 85,
+    "productName": "Product 85",
+    "title": "High-quality Home Appliances product #85",
+    "type": "Home Appliances",
+    "price": 211.45,
+    "image": "https://picsum.photos/seed/85/300/200",
+    "description": "This is a premium Home Appliances item with exceptional build quality and design, model #85."
+  },
+  {
+    "id": 86,
+    "productName": "Product 86",
+    "title": "High-quality Home Decor product #86",
+    "type": "Home Decor",
+    "price": 213.82,
+    "image": "https://picsum.photos/seed/86/300/200",
+    "description": "This is a premium Home Decor item with exceptional build quality and design, model #86."
+  },
+  {
+    "id": 87,
+    "productName": "Product 87",
+    "title": "High-quality Clothing product #87",
+    "type": "Clothing",
+    "price": 216.19,
+    "image": "https://picsum.photos/seed/87/300/200",
+    "description": "This is a premium Clothing item with exceptional build quality and design, model #87."
+  },
+  {
+    "id": 88,
+    "productName": "Product 88",
+    "title": "High-quality Outdoors product #88",
+    "type": "Outdoors",
+    "price": 218.56,
+    "image": "https://picsum.photos/seed/88/300/200",
+    "description": "This is a premium Outdoors item with exceptional build quality and design, model #88."
+  },
+  {
+    "id": 89,
+    "productName": "Product 89",
+    "title": "High-quality Footwear product #89",
+    "type": "Footwear",
+    "price": 220.93,
+    "image": "https://picsum.photos/seed/89/300/200",
+    "description": "This is a premium Footwear item with exceptional build quality and design, model #89."
+  },
+  {
+    "id": 90,
+    "productName": "Product 90",
+    "title": "High-quality Personal Care product #90",
+    "type": "Personal Care",
+    "price": 223.3,
+    "image": "https://picsum.photos/seed/90/300/200",
+    "description": "This is a premium Personal Care item with exceptional build quality and design, model #90."
+  },
+  {
+    "id": 91,
+    "productName": "Product 91",
+    "title": "High-quality Health product #91",
+    "type": "Health",
+    "price": 225.67,
+    "image": "https://picsum.photos/seed/91/300/200",
+    "description": "This is a premium Health item with exceptional build quality and design, model #91."
+  },
+  {
+    "id": 92,
+    "productName": "Product 92",
+    "title": "High-quality Fitness product #92",
+    "type": "Fitness",
+    "price": 228.04,
+    "image": "https://picsum.photos/seed/92/300/200",
+    "description": "This is a premium Fitness item with exceptional build quality and design, model #92."
+  },
+  {
+    "id": 93,
+    "productName": "Product 93",
+    "title": "High-quality Office product #93",
+    "type": "Office",
+    "price": 230.41,
+    "image": "https://picsum.photos/seed/93/300/200",
+    "description": "This is a premium Office item with exceptional build quality and design, model #93."
+  },
+  {
+    "id": 94,
+    "productName": "Product 94",
+    "title": "High-quality Accessories product #94",
+    "type": "Accessories",
+    "price": 232.78,
+    "image": "https://picsum.photos/seed/94/300/200",
+    "description": "This is a premium Accessories item with exceptional build quality and design, model #94."
+  },
+  {
+    "id": 95,
+    "productName": "Product 95",
+    "title": "High-quality Fashion product #95",
+    "type": "Fashion",
+    "price": 235.15,
+    "image": "https://picsum.photos/seed/95/300/200",
+    "description": "This is a premium Fashion item with exceptional build quality and design, model #95."
+  },
+  {
+    "id": 96,
+    "productName": "Product 96",
+    "title": "High-quality Home & Living product #96",
+    "type": "Home & Living",
+    "price": 237.52,
+    "image": "https://picsum.photos/seed/96/300/200",
+    "description": "This is a premium Home & Living item with exceptional build quality and design, model #96."
+  },
+  {
+    "id": 97,
+    "productName": "Product 97",
+    "title": "High-quality Wearables product #97",
+    "type": "Wearables",
+    "price": 239.89,
+    "image": "https://picsum.photos/seed/97/300/200",
+    "description": "This is a premium Wearables item with exceptional build quality and design, model #97."
+  },
+  {
+    "id": 98,
+    "productName": "Product 98",
+    "title": "High-quality Electronics product #98",
+    "type": "Electronics",
+    "price": 242.26,
+    "image": "https://picsum.photos/seed/98/300/200",
+    "description": "This is a premium Electronics item with exceptional build quality and design, model #98."
+  },
+  {
+    "id": 99,
+    "productName": "Product 99",
+    "title": "High-quality Home Appliances product #99",
+    "type": "Home Appliances",
+    "price": 244.63,
+    "image": "https://picsum.photos/seed/99/300/200",
+    "description": "This is a premium Home Appliances item with exceptional build quality and design, model #99."
+  },
+  {
+    "id": 100,
+    "productName": "Product 100",
+    "title": "High-quality Home Decor product #100",
+    "type": "Home Decor",
+    "price": 247.0,
+    "image": "https://picsum.photos/seed/100/300/200",
+    "description": "This is a premium Home Decor item with exceptional build quality and design, model #100."
+  }
+]

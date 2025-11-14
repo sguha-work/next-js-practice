@@ -1,0 +1,3 @@
+export defult interface GetProductsResponse {
+    
+}
