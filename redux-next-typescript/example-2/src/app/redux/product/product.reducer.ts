@@ -27,4 +27,5 @@ const productSlice = createSlice({
         });
     }
 });
-export default productSlice.reducer;
+const ProductReducer = productSlice.reducer;
+export default ProductReducer;

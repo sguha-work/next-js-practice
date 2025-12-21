@@ -5,7 +5,7 @@ import { API_GET_PRODUCT_RESPONSE, Product } from "@/app/interfaces/product.inte
 
 export const fetchAllProduct = createAsyncThunk(
     ACTION_PRODUCT.FETCH_ALL_PRODUCT,
-    async (): Promise<Product[]> => {
+    async (): Promise<Product[]> => {console.log("caling api")
         const stream = await fetch(URL.PRODUCTS.FETCH_ALL_PRODUCT);
         const data: API_GET_PRODUCT_RESPONSE = await stream.json();
         return data.products;
