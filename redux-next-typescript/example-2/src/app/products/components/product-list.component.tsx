@@ -1,13 +1,13 @@
 "use client"
 import { useAppDispatch, useAppSelector } from "@/app/redux/redux.hooks";
 import { useEffect } from "react";
-import { fetchAllProduct } from "@/app/redux/product/product.thunk";
+import { fetchAllProducts } from "@/app/redux/product/product.thunk";
 function ProductListComponent() {
     const dispatch = useAppDispatch()
     const { items, loading, error } = useAppSelector((state) => state.products)
 
     useEffect(() => {
-        dispatch(fetchAllProduct())
+        dispatch(fetchAllProducts())
     }, [dispatch])
 
     if (loading) {
